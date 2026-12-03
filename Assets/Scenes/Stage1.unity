@@ -981,8 +981,10 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uBC8C\uB4E4\uC774 \uC5C6\uC796\uC544?"
+    portrait: {fileID: 0}
   - speaker: 
     text: "\uAFC0\uC744 \uAC00\uC838\uAC08 \uC218 \uC788\uACA0\uAD70."
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -1494,6 +1496,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &664373218
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 664373221}
+  - component: {fileID: 664373220}
+  - component: {fileID: 664373219}
+  m_Layer: 5
+  m_Name: Portrait
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &664373219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664373218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &664373220
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664373218}
+  m_CullTransparentMesh: 1
+--- !u!224 &664373221
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664373218}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1.2}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1640789722}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -730, y: 266}
+  m_SizeDelta: {x: 300, y: 300}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &717533512
 GameObject:
   m_ObjectHideFlags: 0
@@ -2032,8 +2109,10 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uB204\uAC00 \uBB3C\uC744 \uB72C\uAC70\uC9C0?"
+    portrait: {fileID: 0}
   - speaker: 
     text: "\uC798 \uB410\uB2E4. \uC774\uAC70 \uAC00\uC838\uAC00\uBA74 \uB418\uACA0\uC5B4."
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -5500,8 +5579,10 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uB178\uD06CX"
+    portrait: {fileID: 0}
   - speaker: "\uB098"
     text: "\uC774\uC6C3 \uC8FC\uBBFC\uC774 \uC4F4\uAC74\uAC00? \uD760... "
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -5835,7 +5916,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8644841782536388109, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
+  m_Sprite: {fileID: -5362292703166988329, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5855,7 +5936,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 23.5, y: 1.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1.2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 519420032}
@@ -5906,21 +5987,21 @@ MonoBehaviour:
   moveSpeed: 4
   frameTime: 0.15
   downSprites:
-  - {fileID: 8644841782536388109, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: -2864887720030788724, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: 4843165626472721811, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
+  - {fileID: -5362292703166988329, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: -9183474814421927023, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: 4094930355834545784, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
   upSprites:
-  - {fileID: 976001735728925035, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: -1550568414823552556, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: 5912563831752014485, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
+  - {fileID: -2956455614790974670, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: 6646757335500350731, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: 2205422856068950921, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
   leftSprites:
-  - {fileID: 3553983659969285145, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: 7230959403953872031, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: -8445422524088001729, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
+  - {fileID: -1710025177234258205, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: -1520130438184224705, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: 6978142131542690387, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
   rightSprites:
-  - {fileID: 7299904001490812575, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: -1197718989114611912, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
-  - {fileID: 8664660886520168291, guid: 554a36abe48134f448ec3683f3b92bb6, type: 3}
+  - {fileID: -3811027324686367218, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: -8275629492349689178, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
+  - {fileID: -3615608086160406521, guid: dc7f9380baf7b06418d2c8fd103d1b35, type: 3}
   dialogueBox: {fileID: 1410532206}
 --- !u!114 &1273424602
 MonoBehaviour:
@@ -5944,12 +6025,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1273424595}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4beb9cc2d71987e43ad4c33d392e2544, type: 3}
+  m_Script: {fileID: 11500000, guid: 64929a0f779bffc4a9a9772dbc06da1d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  life: 3
-  safeTime: 1
-  lifeText: {fileID: 1306905290}
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  statText: {fileID: 1306905290}
+  gameOverPanel: {fileID: 0}
 --- !u!1 &1306905288
 GameObject:
   m_ObjectHideFlags: 0
@@ -5962,7 +6042,7 @@ GameObject:
   - component: {fileID: 1306905291}
   - component: {fileID: 1306905290}
   m_Layer: 5
-  m_Name: LifeText
+  m_Name: StatText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5985,7 +6065,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 40, y: -100}
-  m_SizeDelta: {x: 385.2761, y: 60}
+  m_SizeDelta: {x: 400, y: 150}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1306905290
 MonoBehaviour:
@@ -6007,7 +6087,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uBAA9\uC228 3"
+  m_text: "\uCCB4\uB825 10 / 10\n\uACF5\uACA9\uB825 2\n\uBB3C\uC57D 0"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: db5345ff957a4b644aff738fa8c9cfde, type: 2}
   m_sharedMaterial: {fileID: 7556992188364625411, guid: db5345ff957a4b644aff738fa8c9cfde, type: 2}
@@ -6073,7 +6153,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 245.14851, w: 0}
+  m_margin: {x: 0, y: 0, z: 0.7136688, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -6279,8 +6359,10 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uD658\uC601\uD569\uB2C8\uB2E4."
+    portrait: {fileID: 0}
   - speaker: 
     text: "\uC990\uAC70\uC6B4 \uB9C8\uC744 \uC0DD\uD65C \uB418\uC2ED\uC1FC."
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -6509,6 +6591,7 @@ MonoBehaviour:
   isOpen: 0
   nearTalk: {fileID: 0}
   nearDoor: {fileID: 0}
+  portraitImage: {fileID: 664373219}
 --- !u!1 &1420888981
 GameObject:
   m_ObjectHideFlags: 0
@@ -8750,6 +8833,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uB2E4\uB78C\uC950"
     text: "\uADF8\uB7FC \uBABB \uC990\uAE30\uB294 \uAC70\uC9C0 \uBB50..."
+    portrait: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -8945,6 +9029,7 @@ RectTransform:
   m_Children:
   - {fileID: 862894515}
   - {fileID: 1625579699}
+  - {fileID: 664373221}
   m_Father: {fileID: 1410532205}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -9038,6 +9123,7 @@ MonoBehaviour:
   - speaker: "\uB2E4\uB78C\uC950"
     text: "\uC798 \uB2E4\uB140\uC640! \uC5F4\uC1E0\uB294 \uB5A0\uB3CC\uC774 \uC5EC\uC6B0\uB098
       \uC232\uC18D\uC5D0\uC11C \uC5BB\uC744 \uC218 \uC788\uC744 \uAC70\uC57C."
+    portrait: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -9175,9 +9261,11 @@ MonoBehaviour:
   - speaker: 
     text: "\uB0B4 \uD06C\uB9AC\uC2A4\uB9C8\uC2A4 \uC7A5\uC2DD\uD488\uC774 \uD558\uB098\uB3C4
       \uC5C6\uC796\uC544?"
+    portrait: {fileID: 0}
   - speaker: 
     text: "\uC5B4\uB5BB\uAC8C \uB41C \uAC70\uC9C0? \uC783\uC5B4\uBC84\uB9B0 \uC7A5\uC2DD\uD488\uC744
       \uCC3E\uC544\uC57C\uACA0\uC5B4."
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -9518,13 +9606,16 @@ MonoBehaviour:
   lines:
   - speaker: "\uB2E4\uB78C\uC950"
     text: "\uBB34\uC2A8 \uC77C\uC774\uC57C?"
+    portrait: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
   - speaker: "\uD1A0\uB07C(\uB098)"
     text: "\uB0B4 \uC7A5\uC2DD\uD488\uC774 \uBAA8\uB450 \uC0AC\uB77C\uC84C\uC5B4!
       \uC774\uB300\uB860 \uD06C\uB9AC\uB9C8\uC2A4\uB97C \uC990\uAE30\uC9C0 \uBABB\uD560
       \uAC70\uC57C."
+    portrait: {fileID: 0}
   - speaker: "\uB2E4\uB78C\uC950"
     text: "\uB208 \uB36E\uC778 \uC232\uC5D0 \uC7A5\uC2DD\uD488\uC774 \uC788\uC744\uC9C0
       \uBAB0\uB77C! \uC544\uB2D8 \uADF8 \uC232\uC758 \uC624\uB450\uB9C9\uC774\uB77C\uB358\uAC00."
+    portrait: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
   choice1: "\uAC00\uBD10\uC57C\uACA0\uC5B4!"
   choice2: "\uAC70\uAE30\uAE4C\uC9C0 \uAC00\uAE34 \uC2EB\uC740\uB370."
   onChoice1:
@@ -9702,7 +9793,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5053287436955222781, guid: 3990e24112a072949a6e427ea54355b1, type: 3}
+  m_Sprite: {fileID: 7579966246130621718, guid: a8c761d16921d7e428db83228f6dd9f9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -9722,7 +9813,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -3.5, y: -2.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1.2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1697302400}
