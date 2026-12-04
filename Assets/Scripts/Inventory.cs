@@ -12,7 +12,8 @@ public class Inventory : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetKeysOnPlay()
     {
-        keys = 0;
+        keys = GameData.keys;
+
     }
 
     // 화면에 열쇠 개수 표시
@@ -25,6 +26,7 @@ public class Inventory : MonoBehaviour
     public void AddKey()
     {
         keys++;
+        GameData.keys = keys;   // 이 줄 추가
         UpdateKeyText();
     }
 
